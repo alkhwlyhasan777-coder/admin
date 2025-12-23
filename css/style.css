@@ -1,0 +1,75 @@
+*{
+    margin: 0 !important;
+    padding: 0 !important;
+}
+.section{
+    justify-content: end;
+    font-palette: 11px;
+    font-weight: 400;
+}
+.content-page{
+    margin-top: 30px;
+    gap: 1rem;
+    justify-content: end;
+
+}
+div .icon {
+    width: 23px;
+    height: 23px;
+    background-color: rgb(255, 115, 28);
+    border-radius: 50%;
+    color:#fff;
+    text-align: center;
+    position: relative;
+    font-size: 12px;
+}
+.border {
+    border-radius: 8px;
+}
+.icon i{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-55% , -50%);
+}
+.title{
+    gap: 20px;
+    align-items: center;
+    
+}
+.title span{
+    font-size: 17px;
+    font-weight: 600;
+}
+.border >span{
+    font-weight: 600;
+    padding-right: 20px;
+    justify-content: space-around;
+}
+.current-new p{
+    font-size: 13px;
+    font-weight: 400;
+}
+.current-new span{
+    font-size: 13px;
+    font-weight: 600;
+    
+}
+.tipe{
+    height: 3rem;
+
+}
+.color{
+    background-color: rgba(230, 165, 68, 0.186);
+}
+.bg{
+    background-color: rgba(230, 165, 68, 0.347);
+}
+.button{
+    height: 2rem;
+    width: 15rem;
+}
+p >.checkbox{
+    width: 150px;
+    height: 10px;
+}
